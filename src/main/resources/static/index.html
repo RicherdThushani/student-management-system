@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Student Management System</h1>
+    <button onclick="toggleTheme()">Dark Mode</button>
+    <h3>Total Students: <span id="count">0</span></h3>
+    <div class="form-container">
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="text" id="StudentId" placeholder="Student ID">
+        <input type="text" id="Course" placeholder="Course">
+        <input type="email" id="email" placeholder="Email">
+        <button onclick="addStudent()">Add Student</button>
+    </div>
+    <h2>Student List</h2>
+    <input type="text" id="search" placeholder="Search student by name..." onkeyup="searchStudent()">
+    <button onclick="exportCSV()">Download CSV</button>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Student ID</th>
+                <th>Course</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody id="studentTable">
+
+        </tbody>
+    </table>
+    <script src="script.js"></script>
+</body>
